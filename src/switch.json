@@ -1,0 +1,532 @@
+{
+ "storiesScanned": 24,
+ "compares": [
+  "cvent",
+  "goldcast",
+  "splash",
+  "swoogo"
+ ],
+ "tools": [
+  {
+   "name": "Demio",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/cloudsmith-webinars",
+     "slug": "cloudsmith-webinars",
+     "title": "Designed for attention: Cloudsmith’s secrets for successful webinars",
+     "migrated": [
+      "Demio",
+      "Zoom",
+      "Restream"
+     ],
+     "industry": "Package management",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "300+",
+       "label": "Average webinar registrations"
+      },
+      {
+       "value": "10%",
+       "label": "Increase in registrations MoM"
+      },
+      {
+       "value": "41.5",
+       "label": "Average minutes spent at the webinars"
+      }
+     ],
+     "quote": {
+      "short": "",
+      "long": "Zuddl is the 1 tool in my tool chain that works every single time and that I don’t have to worry about at all. It has so many features that are so easy to use. It’s a really comprehensive solution for webinars that is bang for your buck.",
+      "name": "Hillary Foster",
+      "role": "Global Events and Sponsorship Lead, Cloudsmith"
+     },
+     "features": [
+      "Landing Page Builder",
+      "Slack Integration",
+      "Studio"
+     ]
+    },
+    {
+     "url": "https://www.zuddl.com/customer-stories/running-cybersec-webinars-sprinto-style",
+     "slug": "running-cybersec-webinars-sprinto-style",
+     "title": "60% more registrations and 80% stay rate: Running CyberSec webinars Sprinto style",
+     "migrated": [
+      "Demio",
+      "Airmeet"
+     ],
+     "industry": "Compliance automation",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "60%",
+       "label": "Increase in registrations over 6 months"
+      },
+      {
+       "value": "45%",
+       "label": "Turnout"
+      },
+      {
+       "value": "80%",
+       "label": "Average attendee stay rate"
+      }
+     ],
+     "quote": {
+      "short": "If you’re not using Zuddl Webinars already, you’re really missing out",
+      "long": "Zuddl Webinars is a fantastic enabler for marketing teams to easily optimize webinars for higher impact: registrations, turnout, MQLs, you name it. Coupled with the amazing CS response rate, and the constant product updates means that the product is always improving, if you’re not using Zuddl Webinars already, you’re really missing out.",
+      "name": "Aarthisri Srinivasan",
+      "role": "Events Marketer, Sprinto HQ"
+     },
+     "features": [
+      "Studio",
+      "Analytics",
+      "Customer Support"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hopin",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/streetbees-get-their-webinars-buzzing",
+     "slug": "streetbees-get-their-webinars-buzzing",
+     "title": "Streetbees Get Their Webinars Buzzing: 38% increase in MQLs",
+     "migrated": [
+      "Hopin"
+     ],
+     "industry": "Consumer insights/analytics",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "40%",
+       "label": "Registration-to-attendance ratio"
+      },
+      {
+       "value": "38%",
+       "label": "Increase in MQLs from webinars"
+      },
+      {
+       "value": "51%",
+       "label": "Engaged Attendees"
+      }
+     ],
+     "quote": {
+      "short": "I really like the webinar customization options on Zuddl!",
+      "long": "I really like the webinar customization options on Zuddl. Our webinars look really slick. I love how we've set it up and have gotten loads of really positive feedback on it!",
+      "name": "Emily Kavanagh",
+      "role": "Marketing Director, Streetbees"
+     },
+     "features": [
+      "Showflow",
+      "CTA banner",
+      "Automated email reminders"
+     ]
+    },
+    {
+     "url": "https://www.zuddl.com/customer-stories/zylo-conference-pipeline",
+     "slug": "zylo-conference-pipeline",
+     "title": "Zylo’s user conference SaaSMe ’23 drives 46% growth in new pipeline as compared to 2022",
+     "migrated": [
+      "Hopin"
+     ],
+     "industry": "SaaS management",
+     "useCase": "Conference",
+     "stats": [
+      {
+       "value": "26%",
+       "label": "More registrations"
+      },
+      {
+       "value": "50%",
+       "label": "Rise in existing customers exploring new products"
+      },
+      {
+       "value": "46%",
+       "label": "Increase in new business pipeline in just 2 months"
+      }
+     ],
+     "quote": {
+      "short": "Zuddl is absolutely unparalleled in how it can turn event engagement into real pipeline.",
+      "long": "It would have taken a herculean manual lift to accomplish the things that Zuddl made possible for us through the platform. The way the Salesforce integration is intentionally orchestrated to let you push data into Salesforce and use that in conjunction with other customer and account data - there is nobody who is doing it remotely close to how Zuddl is doing it. There is no other tool that can provide the same opportunity and results.",
+      "name": "Brad Brown",
+      "role": "Senior Director of Marketing and Sales Ops, Zylo"
+     },
+     "features": [
+      "Salesforce Integration",
+      "Studio",
+      "Analytics"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Restream",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/cloudsmith-webinars",
+     "slug": "cloudsmith-webinars",
+     "title": "Designed for attention: Cloudsmith’s secrets for successful webinars",
+     "migrated": [
+      "Demio",
+      "Zoom",
+      "Restream"
+     ],
+     "industry": "Package management",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "300+",
+       "label": "Average webinar registrations"
+      },
+      {
+       "value": "10%",
+       "label": "Increase in registrations MoM"
+      },
+      {
+       "value": "41.5",
+       "label": "Average minutes spent at the webinars"
+      }
+     ],
+     "quote": {
+      "short": "",
+      "long": "Zuddl is the 1 tool in my tool chain that works every single time and that I don’t have to worry about at all. It has so many features that are so easy to use. It’s a really comprehensive solution for webinars that is bang for your buck.",
+      "name": "Hillary Foster",
+      "role": "Global Events and Sponsorship Lead, Cloudsmith"
+     },
+     "features": [
+      "Landing Page Builder",
+      "Slack Integration",
+      "Studio"
+     ]
+    },
+    {
+     "url": "https://www.zuddl.com/customer-stories/how-about-storyblok-scales-up-attendee-engagement",
+     "slug": "how-about-storyblok-scales-up-attendee-engagement",
+     "title": "Deminars that deliver - How Storyblok scaled up attendee engagement to 89%",
+     "migrated": [
+      "Restream"
+     ],
+     "industry": "CMS",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "89%",
+       "label": "Attendee engagement"
+      },
+      {
+       "value": "85+",
+       "label": "Leads from CTA banner"
+      },
+      {
+       "value": "450%",
+       "label": "Improvement in poll participation"
+      }
+     ],
+     "quote": {
+      "short": "A game-changer for our webinar pipeline!",
+      "long": "Zuddl has been a game-changer for our webinar pipeline. Now, we’re able to maintain consistency not just in terms of delivering a great event experience but also when it comes to hitting our numbers. Apart from a 30% improvement in turnout, Zuddl Webinars has simplified a huge chunk of the event execution by cutting out manual work. I’d say Zuddl feels more modern compared to other platforms I’ve used in the past.",
+      "name": "Kevin Davidson",
+      "role": "Senior Demand Generation Specialist"
+     },
+     "features": []
+    }
+   ]
+  },
+  {
+   "name": "Accelevents",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/how-qs-reimagined-global-educational-events-with-zuddl",
+     "slug": "how-qs-reimagined-global-educational-events-with-zuddl",
+     "title": "How QS Reimagined Global Educational Events with Zuddl",
+     "migrated": [
+      "Accelevents"
+     ],
+     "industry": "Education",
+     "useCase": "Hybrid/In-Person Conference",
+     "stats": [
+      {
+       "value": "40%",
+       "label": "attendee turnout across its hybrid events"
+      },
+      {
+       "value": "70%",
+       "label": "engagement during the event, driving participation via CTAs, polls, and Q&A"
+      },
+      {
+       "value": "",
+       "label": ""
+      }
+     ],
+     "quote": {
+      "short": "Flexible and fosters deeper connections!",
+      "long": "What I love about Zuddl is the flexibility to move virtual delegates into specific rooms at any time and also create interest-based networking opportunities that mirror in-person experiences, fostering deeper connections among attendees.",
+      "name": "Mak Leeson",
+      "role": "Institutional Marketing Executive"
+     },
+     "features": [
+      "Landing Page Builder",
+      "Ticketing and Registrations",
+      "Speaker and Sponsor Portals"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Airmeet",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/running-cybersec-webinars-sprinto-style",
+     "slug": "running-cybersec-webinars-sprinto-style",
+     "title": "60% more registrations and 80% stay rate: Running CyberSec webinars Sprinto style",
+     "migrated": [
+      "Demio",
+      "Airmeet"
+     ],
+     "industry": "Compliance automation",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "60%",
+       "label": "Increase in registrations over 6 months"
+      },
+      {
+       "value": "45%",
+       "label": "Turnout"
+      },
+      {
+       "value": "80%",
+       "label": "Average attendee stay rate"
+      }
+     ],
+     "quote": {
+      "short": "If you’re not using Zuddl Webinars already, you’re really missing out",
+      "long": "Zuddl Webinars is a fantastic enabler for marketing teams to easily optimize webinars for higher impact: registrations, turnout, MQLs, you name it. Coupled with the amazing CS response rate, and the constant product updates means that the product is always improving, if you’re not using Zuddl Webinars already, you’re really missing out.",
+      "name": "Aarthisri Srinivasan",
+      "role": "Events Marketer, Sprinto HQ"
+     },
+     "features": [
+      "Studio",
+      "Analytics",
+      "Customer Support"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Connex IT",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/iaem-keeps-members-engaged",
+     "slug": "iaem-keeps-members-engaged",
+     "title": "IAEM keeps members engaged for an avg 23 hours at their annual conference",
+     "migrated": [
+      "Connex IT"
+     ],
+     "industry": "Emergency Management",
+     "useCase": "Conference",
+     "stats": [
+      {
+       "value": "86%",
+       "label": "Turnout"
+      },
+      {
+       "value": "1405 minutes",
+       "label": "Average time spent at event"
+      },
+      {
+       "value": "25",
+       "label": "Fewer hours of staff time required to plan and run the event"
+      }
+     ],
+     "quote": {
+      "short": "",
+      "long": "The platform capabilities - from customization to easy registration to video production - provided quite a lot of flexibility meaning there was less of a lift from our end. And the support we received from the CS team was leaps and bounds beyond anything we’ve had in the past.",
+      "name": "John Osborne",
+      "role": "Digital Events Specialist, IAEM"
+     },
+     "features": [
+      "Zuddl Studio",
+      "Engagement Tools",
+      "On-Demand Content"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Eventbrite",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/how-creatoriq-cut-check-in-time-by-35-and-boosted-attendance-by-12",
+     "slug": "how-creatoriq-cut-check-in-time-by-35-and-boosted-attendance-by-12",
+     "title": "How CreatorIQ Achieved 12% Higher Attendee Turnout and Significantly Faster Check-Ins",
+     "migrated": [
+      "Eventbrite",
+      "Splash"
+     ],
+     "industry": "Influencer Marketing Platform",
+     "useCase": "Conferences and Field Events",
+     "stats": [
+      {
+       "value": "35%",
+       "label": "Reduced Check-in time"
+      },
+      {
+       "value": "12%",
+       "label": "Increased Attendee Turnout"
+      },
+      {
+       "value": "",
+       "label": ""
+      }
+     ],
+     "quote": {
+      "short": "",
+      "long": "We wanted to have the flexibility and willingness to create a solution that was going to fit for our specific team and not making our needs fit within the Platform's abilities.",
+      "name": "Hannah Collins",
+      "role": "Event Marketing Manager"
+     },
+     "features": [
+      "Landing Page Builder",
+      "Check-in + Badge Printing",
+      "Lead Capture App"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GoTo Webinar",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/vwo-hosts-4-webinars-monthly-36-attendees-return-for-more",
+     "slug": "vwo-hosts-4-webinars-monthly-36-attendees-return-for-more",
+     "title": "From Planning to Execution: VWO’s Formula for 36% Return Attendees in Monthly Webinars",
+     "migrated": [
+      "GoTo Webinar"
+     ],
+     "industry": "Website optimization",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "36%",
+       "label": "Return attendees"
+      },
+      {
+       "value": "6%",
+       "label": "Increase in turnout over a year"
+      },
+      {
+       "value": "4",
+       "label": "Webinars held per month"
+      }
+     ],
+     "quote": {
+      "short": "Our webinars are now powerful tools for business growth.",
+      "long": "VWO's partnership with Zuddl has truly elevated our webinar game. With the one-click duplication feature, hosting four webinars monthly has become a seamless process, and the other tools and integrations has let us scale our engagement efforts effectively. Our webinars are now powerful tools for audience connection and business growth.”",
+      "name": "Vipul Bansal",
+      "role": "Senior Marketing Manager, VWO"
+     },
+     "features": [
+      "Studio",
+      "Integrations",
+      "Duplication"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Splash",
+   "hasCompare": true,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/how-creatoriq-cut-check-in-time-by-35-and-boosted-attendance-by-12",
+     "slug": "how-creatoriq-cut-check-in-time-by-35-and-boosted-attendance-by-12",
+     "title": "How CreatorIQ Achieved 12% Higher Attendee Turnout and Significantly Faster Check-Ins",
+     "migrated": [
+      "Eventbrite",
+      "Splash"
+     ],
+     "industry": "Influencer Marketing Platform",
+     "useCase": "Conferences and Field Events",
+     "stats": [
+      {
+       "value": "35%",
+       "label": "Reduced Check-in time"
+      },
+      {
+       "value": "12%",
+       "label": "Increased Attendee Turnout"
+      },
+      {
+       "value": "",
+       "label": ""
+      }
+     ],
+     "quote": {
+      "short": "",
+      "long": "We wanted to have the flexibility and willingness to create a solution that was going to fit for our specific team and not making our needs fit within the Platform's abilities.",
+      "name": "Hannah Collins",
+      "role": "Event Marketing Manager"
+     },
+     "features": [
+      "Landing Page Builder",
+      "Check-in + Badge Printing",
+      "Lead Capture App"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zoom",
+   "hasCompare": false,
+   "stories": [
+    {
+     "url": "https://www.zuddl.com/customer-stories/cloudsmith-webinars",
+     "slug": "cloudsmith-webinars",
+     "title": "Designed for attention: Cloudsmith’s secrets for successful webinars",
+     "migrated": [
+      "Demio",
+      "Zoom",
+      "Restream"
+     ],
+     "industry": "Package management",
+     "useCase": "Webinar",
+     "stats": [
+      {
+       "value": "300+",
+       "label": "Average webinar registrations"
+      },
+      {
+       "value": "10%",
+       "label": "Increase in registrations MoM"
+      },
+      {
+       "value": "41.5",
+       "label": "Average minutes spent at the webinars"
+      }
+     ],
+     "quote": {
+      "short": "",
+      "long": "Zuddl is the 1 tool in my tool chain that works every single time and that I don’t have to worry about at all. It has so many features that are so easy to use. It’s a really comprehensive solution for webinars that is bang for your buck.",
+      "name": "Hillary Foster",
+      "role": "Global Events and Sponsorship Lead, Cloudsmith"
+     },
+     "features": [
+      "Landing Page Builder",
+      "Slack Integration",
+      "Studio"
+     ]
+    }
+   ]
+  }
+ ]
+}
